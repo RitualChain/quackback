@@ -38,7 +38,7 @@ ENV NODE_ENV=production
 
 # Build the widget bundle first — apps/web imports packages/widget/dist/browser.js
 # via a Vite ?raw import, so the file must exist before the TanStack Start build runs.
-RUN bun run --filter @quackback/widget build
+RUN bun run --filter @ritualchain/widget build
 
 # Build the TanStack Start application
 WORKDIR /app/apps/web
